@@ -19,12 +19,12 @@
 
         <FrameLayout
             android:layout_width="match_parent"
-            android:layout_height="match_parent">
+            android:layout_height="750dp">
 
             <ImageView
                 android:id="@+id/imageView3"
                 android:layout_width="wrap_content"
-                android:layout_height="match_parent"
+                android:layout_height="760dp"
                 android:scaleType="centerCrop"
                 app:srcCompat="@drawable/foto_biblioteca_ufg" />
 
@@ -55,18 +55,21 @@
                     app:autoSizeTextType="none" />
 
 
-                <TextView
-                    android:id="@+id/textView2"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="15dp"
-                    android:fontFamily="casual"
-                    android:paddingStart="24dp"
-                    android:paddingEnd="24dp"
-                    android:text="UFG"
-                    android:textAlignment="center"
-                    android:textColor="#F2EEEE"
-                    android:textSize="48sp" />
+                <FrameLayout
+                    android:layout_width="300dp"
+                    android:layout_height="150dp"
+                    android:layout_gravity="center"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginBottom="20dp">
+
+                    <ImageView
+                        android:id="@+id/imageView4"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="bottom"
+                        android:scaleType="fitCenter"
+                        app:srcCompat="@drawable/francisco_gavidia_university_logo_svg" />
+                </FrameLayout>
 
                 <Button
                     android:id="@+id/button"
@@ -74,7 +77,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center_horizontal"
-                    android:layout_marginTop="200dp"
+                    android:layout_marginTop="170dp"
                     android:fontFamily="casual"
                     android:text="Ver Detalles"
                     android:textAllCaps="false"
